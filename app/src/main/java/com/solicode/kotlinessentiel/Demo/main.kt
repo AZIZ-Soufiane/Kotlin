@@ -24,6 +24,7 @@ fun levelLabel(count: Int): String = when {
 
 }
 
+
 fun sum0to(n: Int): Int {
     require(n >= 0)
     var s = 0
