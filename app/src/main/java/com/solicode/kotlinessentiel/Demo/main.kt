@@ -14,7 +14,6 @@ fun main() {
     println("The sum from 0 to $n is ${sum0to(n)}")
 }
 
-
 fun levelLabel(count: Int): String = when {
     count < 0 -> "Invalid"
     count == 0 -> "Beginner"
